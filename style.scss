@@ -1,0 +1,19 @@
+---
+---
+
+@import "minima";
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.intro p {
+  flex: 1;
+}
+
+.intro img {
+  width: 350px;
+  max-width: 40%;
+}
