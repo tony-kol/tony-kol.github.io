@@ -1,0 +1,23 @@
+---
+---
+
+@import "minima";
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.intro p {
+  flex: 1;
+}
+
+.intro img {
+  width: 250px;
+  max-width: 40%;
+}
+
+@media (max-width: 600px) {
+  .intro { flex-direction: column; }
+}
