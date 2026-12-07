@@ -1,16 +1,8 @@
+theme: minima
 title: Anthony Kolshorn
-
-# author: 
-#   name: Anthony Kolshorn
-  # email: your-email@domain.com
   
 description: >
 Personal Webpage of Anthony Kolshorn.
-
-theme: minima
-# plugins:
-#   - jekyll-feed
-#   - jekyll-seo-tag
 
 header_pages:
   - index.html
