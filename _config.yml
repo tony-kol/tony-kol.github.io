@@ -1,8 +1,15 @@
 theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
 title: Anthony Kolshorn
-# author:
-#   -  
-#   -  
+
+author: 
+  name: Anthony Kolshorn
+  # email: your-email@domain.com
+
+description: Personal Webpage of Anthony Kolshorn.
+
 header_pages:
   - index.html
   - publications.md
