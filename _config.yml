@@ -1,7 +1,10 @@
 theme: minima
 title: Anthony Kolshorn
+
+author:
+  name: Anthony Kolshorn
   
-description: Personal Webpage of Anthony Kolshorn.
+description: Personal Webpage
 
 header_pages:
   - index.html
