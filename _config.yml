@@ -1,7 +1,7 @@
 theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+# plugins:
+#   - jekyll-feed
+#   - jekyll-seo-tag
 title: Anthony Kolshorn
 
 author: 
