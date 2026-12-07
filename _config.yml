@@ -1,5 +1,8 @@
 theme: minima
 title: Anthony Kolshorn
+author:
+  -  
+  -  
 header_pages:
   - index.html
   - about.md
